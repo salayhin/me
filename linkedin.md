@@ -12,23 +12,23 @@
 Mobile-optimized (~95 chars — essentials survive truncation):
 
 ```
-Data Platform Architect · Solution Architecture & Data Engineering · Cloud Data Platforms at Scale
+Technical Lead & Data Platform Architect | Data Engineering
 ```
 
 Longer keyword-rich alternative (desktop, ~150 chars):
 
 ```
-Data Platform Architect · Solution Architecture & Data Engineering · Large-Scale Cloud Data Platforms · Lakehouse · dbt · Security & Governance
+Technical Lead & Data Platform Architect | Data Engineering · Large-Scale Cloud Data Platforms · Lakehouse · dbt · Security & Governance
 ```
 
 ---
 
-## About (1,976 chars; LinkedIn limit 2,600)
+## About (1,991 chars; LinkedIn limit 2,600)
 
-Data Platform Architect
-Sole architect and primary technical decision-maker for a company-wide data platform.
+Technical Lead & Data Platform Architect
+Sole architect and final technical decision-maker for a company-wide data platform.
 
-I design and deliver the data platforms other teams build on. Over 15+ years I have moved from backend engineering into large-scale cloud data platforms, and today I own the full arc: requirements to technical specifications, target architecture and design standards, and delivery through release and run, with security and compliance integrated from day one.
+I design and deliver the data platforms other teams build on. Over 16+ years I have moved from backend engineering into large-scale cloud data platforms, and today I own the full arc: requirements to technical specifications, target architecture and design standards, and delivery through release and run, with security and compliance integrated from day one.
 
 Three areas I drive:
 
@@ -50,23 +50,33 @@ I believe a modern platform must treat data as a product, and that the architect
 ### Zeals Co., Ltd · Tokyo, Japan / Remote
 *Career progression across three roles (Apr 2021 – Present); joined remotely, relocated to Tokyo in 2022.*
 
-#### Staff Data Platform Engineer · Permanent · Nov 2023 – Present · Tokyo, Japan · On-site · 1,902 chars when pasted with blank lines (limit 2,000)
+#### Staff Data Platform Engineer · Permanent · Nov 2023 – Present · Tokyo, Japan · On-site · 1,997 chars when pasted with blank lines (limit 2,000)
 
-- Sole architect and primary technical decision-maker for the company-wide data platform used by analytics, ML, and BI teams. Operate the BI layer (Tableau, Redash) as a platform-managed service.
-- Translate stakeholder requirements into technical specifications. Author design documents (HLD-style proposals, architecture decision records) and platform standards, and lead design reviews.
-- Led adoption of dbt Cloud as the platform's modeling and semantic/metrics layer, with automated testing and documentation standards; analytics engineers now own their models. Reduced stakeholder-facing data incidents from 2–3 per month to fewer than one every two months, and pipeline maintenance from 1–2 days/week to a few hours.
-- Own security and compliance by design: column-level PII masking at ingest, GDPR right-to-erasure across Iceberg tables and snapshots, and cloud resources, IAM, and secrets managed as Infrastructure-as-Code via Terraform. End-to-end data lineage and metadata via dbt and GCP-native lineage tracking; partnered with security engineers on SOC 2 compliance.
-- Drove a platform-wide cost program spanning BigQuery optimization and the Iceberg migration, lowering monthly spend by approximately 60% (from ¥1.2M to under ¥500K).
-- Delivered an end-to-end FinOps & observability application on GKE (Kubernetes): daily cost collection across all GCP projects, expensive-query and cache-miss alerts, BigQuery freshness and quota alerts, pipeline summaries, and a central observability dashboard.
-- Designed a custom MCP server, a governed data-access API for AI-assisted analytics on BigQuery: schema discovery and plain-language querying of business metrics, restricted to gold tables via a security layer. Now extending it into active cost governance (dry-run cost gating, optimization advisor).
-- Mentor engineers and drive reuse of platform patterns to reduce technical debt.
+- Technical lead and sole architect for the company-wide data platform used by analytics, ML and BI teams. Final decision-maker on architecture, with go/no-go sign-off on every change to production.
 
-#### Senior Data Platform Engineer · Permanent · Nov 2022 – Oct 2023 · Tokyo, Japan · On-site · 1,177 chars when pasted with blank lines (limit 2,000)
+- Review code and architecture across the data team and lead design reviews. Turn stakeholder requirements into specifications, design documents and standards.
 
-- Defined and delivered the target architecture: a production Apache Iceberg lakehouse on GCS (BigLake Metastore), queried by both BigQuery and Spark on Dataproc. Selected based on documented trade-offs: cost, multi-engine reads without duplication, and protobuf schema evolution.
-- Built the team's core pipeline framework: a Docker- and script-driven system that provisions ephemeral Dataproc clusters. It runs Scala/Spark ingestion of approximately 100 GB/day (peaking at 1 TB) of protobuf events from Pub/Sub through landing, bronze, and gold medallion layers, with automated Iceberg table maintenance. Orchestrated end-to-end on Cloud Composer (Airflow), the platform's primary orchestrator.
+- Mentor two engineers on code organization, code review and design; one has since been promoted.
+
+- Core technical member of the hiring committee, a main interviewer for the team, and part of the final hiring decision.
+
+- Led a cross-team effort with business and engineering to map where tenant data lives in the lakehouse, then built a tool that removes or masks a customer's data on request and verifies nothing is left. The same framework continuously scans for customer PII, for the team to label and act on.
+
+- Led dbt Cloud adoption as the platform's modeling and metrics layer, with testing and docs standards; analytics engineers now own models. Cut data incidents from 2-3 a month to fewer than one every two months, and pipeline maintenance from 1-2 days a week to a few hours.
+
+- Own delivery: CI/CD via GitHub Actions for all platform workloads, release readiness and UAT, runbooks. Defined data contracts, quality standards and SLAs across teams.
+
+- Drove a platform-wide cost program (BigQuery optimization, Iceberg migration): spend down about 60% (¥1.2M to under ¥500K), query runtime down up to 90%.
+
+- Defined the target architecture: a production Iceberg lakehouse on GCS, queried by BigQuery and Spark on Dataproc. Built the core pipeline framework: Scala/Spark ingestion of about 100 GB/day (peaks of 1 TB) on Cloud Composer (Airflow).
+
+- Own security and compliance by design: PII masking at ingest; resources, IAM and secrets as code in Terraform; SOC 2 work with security engineers.
+
+- Built a FinOps and observability app on GKE and a governed MCP server for AI-assisted BigQuery analytics, now being extended into cost governance.
+
+#### Senior Data Platform Engineer · Permanent · Nov 2022 – Oct 2023 · Tokyo, Japan · On-site · 211 chars when pasted with blank lines (limit 2,000)
+
 - Optimized BigQuery workloads using system tables and billing exports: partitioning, clustering, and gold-layer star-schema modeling (dim_/fact_ tables). Reduced query runtime by up to 90% and scan volume by 80%.
-- Own technical delivery practices: CI/CD via GitHub Actions for all platform workloads (Spark pipelines and dbt models), release readiness and UAT coordination, and runbooks for support readiness. Defined data contracts, quality standards, and SLAs across teams.
 
 #### Senior Data & Infrastructure Engineer (Remote) · Full-time · Apr 2021 – Oct 2022 · Dhaka, Bangladesh · Remote
 
@@ -118,7 +128,7 @@ I believe a modern platform must treat data as a product, and that the architect
 
 ## Skills section (LinkedIn "Skills" — top 5 pinned first)
 
-Pinned: Solution Architecture · Data Architecture · Data Engineering · Apache Spark · Google Cloud Platform
+Pinned: Technical Leadership · Solution Architecture · Data Architecture · Data Engineering · Apache Spark
 
 Then: Apache Iceberg · dbt · Data Modeling · Apache Airflow · BigQuery · Terraform · CI/CD · Kubernetes · Data Governance · Data Security · FinOps · Python · Scala · SQL · Backend Development · API Design · AWS
 
@@ -126,7 +136,7 @@ Then: Apache Iceberg · dbt · Data Modeling · Apache Airflow · BigQuery · Te
 
 ## Notes
 
-- **Attribution rule (updated 2026-09-09):** LinkedIn caps each role description at 2,000 characters, so the 12 résumé bullets are split verbatim across two roles: Staff (architecture/leadership, dbt, security, cost program, FinOps app, MCP, mentoring; delivery-practices bullet is under Senior per user 2026-09-09; lightly trimmed to 1,902 chars incl. blank lines: BI "service" singular, "lead design reviews", "own their models", no "with stakeholders"/"with PR review"/"for the analytics layer"/"(BigQuery policies)", MCP cost-governance clause parenthetical) and Senior Data Platform Engineer (Iceberg target architecture, pipeline framework, BigQuery optimization, delivery practices/CI-CD; built in that period, extended as Staff; FinOps app moved to Staff per user 2026-09-09). About is capped at 2,000 by user preference (LinkedIn limit 2,600).
+- **Attribution rule (updated 2026-12-21):** LinkedIn caps each role description at 2,000 characters. The Staff role carries all 11 résumé bullets, in résumé order, lightly shortened to fit (1,997 chars incl. blank lines): the 6 later bullets trimmed (delivery, cost, architecture/framework, security, FinOps/MCP merged wording, dbt) and the tenant-data bullet shortened. Senior Data Platform Engineer keeps only the BigQuery optimization bullet, which the résumé no longer lists separately. About is 1,991 chars (LinkedIn limit 2,600).
 - **Honesty guardrails kept:** no "Leader"/people-management claims; "sole architect" = depth in a 6-person data org; MCP verb is "Designed"; AWS beyond S3/Lambda is personal projects; no Azure, Power Platform, or SAP; Japanese stays beginner.
 - **Pathao on LinkedIn (2026-09-09):** two roles (Senior Data Engineer Jun 2018–Dec 2019; Level 2 Jan 2020–May 2021, start date inferred from the earlier role's end, confirm). Lake/warehouse + reporting framework live under the earlier role; telemetry, 20+ sources, metrics framework, analytics ecosystem under Level 2. Removed unmeasurable 70% / 90% / 99.9% figures from the earlier role per the verified-metrics rule.
 - **Interview-probe readiness:** "up to 90%" query improvement (median vs. best-case); GDPR erasure mechanics on Iceberg snapshots; "runbooks" — be ready to show an operational procedure, not just a README; "semantic layer" — dbt metrics/semantic layer specifics.

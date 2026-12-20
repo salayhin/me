@@ -5,23 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Salayhin Md Sirajus | Data Platform Architect | Solution Architecture & Data Engineering</title>
+    <title>Salayhin Md Sirajus | Data Platform Architect | Data Engineering</title>
 
     <!-- Meta Description for SEO -->
     <meta name="description"
-        content="Data Platform Architect with 15+ years across backend engineering and large-scale cloud data platforms: sole architect of a production Apache Iceberg lakehouse on GCP, solution architecture, security and governance by design, and AI-assisted analytics with MCP.">
+        content="Technical lead and Data Platform Architect with 16+ years across backend engineering and large-scale cloud data platforms: sole architect of a production Apache Iceberg lakehouse on GCP, solution architecture, security and governance by design, and AI-assisted analytics with MCP.">
 
     <!-- Open Graph Tags for Social Sharing -->
     <meta property="og:title"
-        content="Salayhin Md Sirajus | Data Platform Architect | Solution Architecture & Data Engineering">
+        content="Salayhin Md Sirajus | Technical Lead & Data Platform Architect | Data Engineering">
     <meta property="og:description"
-        content="Data Platform Architect with 15+ years across backend engineering and large-scale cloud data platforms: sole architect of a production Apache Iceberg lakehouse on GCP, solution architecture, security and governance by design, and AI-assisted analytics with MCP.">
+        content="Technical lead and Data Platform Architect with 16+ years across backend engineering and large-scale cloud data platforms: sole architect of a production Apache Iceberg lakehouse on GCP, solution architecture, security and governance by design, and AI-assisted analytics with MCP.">
     <meta property="og:type" content="website">
 
     <!-- Twitter Card Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title"
-        content="Salayhin Md Sirajus | Data Platform Architect | Solution Architecture & Data Engineering">
+        content="Salayhin Md Sirajus | Technical Lead & Data Platform Architect | Data Engineering">
     <meta name="twitter:description"
         content="Data Platform Architect: sole architect of a production Apache Iceberg lakehouse on GCP, solution architecture, security and governance by design, and AI-assisted analytics with MCP.">
 
@@ -75,7 +75,7 @@
                 <div class="hero-text">
                     <p class="hero-greeting">Hello, I'm</p>
                     <h1 class="hero-name">Salayhin</h1>
-                    <h2 class="hero-title">Data Platform Architect | Solution Architecture & Data Engineering</h2>
+                    <h2 class="hero-title">Technical Lead & Data Platform Architect | Data Engineering</h2>
                     <p class="hero-description">I architect and operate cloud-native data platforms: a production Apache
                         Iceberg lakehouse on GCP, governed and secured end-to-end. I make the platform-level
                         decisions that balance performance, cost, reliability, and developer productivity for analytics,
@@ -123,7 +123,7 @@
             <div class="about-content">
                 <div class="about-text">
                     <h3>My Journey in Data Engineering</h3>
-                    <p>I’m a Data Platform Architect with 15+ years across backend engineering and large-scale cloud
+                    <p>I’m a technical lead and Data Platform Architect with 16+ years across backend engineering and large-scale cloud
                         data platforms, currently the sole architect and primary technical decision-maker for a
                         company-wide data platform. I set the target architecture and design standards, and own delivery
                         from requirements to production with security and compliance integrated from day one.</p>
@@ -145,7 +145,7 @@
             </div>
             <div class="resume-simple">
                 <div class="resume-header">
-                    <p class="resume-tagline">Data Platform Architect | Solution Architecture &amp; Data Engineering</p>
+                    <p class="resume-tagline">Technical Lead &amp; Data Platform Architect | Data Engineering</p>
                     <div class="resume-actions">
                         <a href="resume/Md_Sirajus_Salayhin_Data_Platform_Architect.pdf" target="_blank"
                             class="btn btn-secondary open-pdf-modal" data-modal-title="Resume Preview">
@@ -194,12 +194,11 @@
                     </div>
                     <div class="experience-content">
                         <div class="achievements">
-                            <div class="achievement">Sole architect and primary technical decision-maker for the
-                                company-wide data platform used by analytics, ML, and BI teams. Operate the BI layer
-                                (Tableau, Redash) as platform-managed services.</div>
-                            <div class="achievement">Translate stakeholder requirements into technical specifications.
-                                Author design documents (HLD-style proposals, architecture decision records) and
-                                platform standards, and lead architecture and design reviews.</div>
+                            <div class="achievement">Technical lead and sole architect for the company-wide data platform used by analytics, ML and BI teams. Final decision-maker on platform architecture, with go/no-go sign-off on every change before it reaches production.</div>
+                            <div class="achievement">Review code and architecture across the data team and lead design reviews. Translate stakeholder requirements into technical specifications, design documents and platform standards.</div>
+                            <div class="achievement">Mentor two engineers on code organization, code review and design; one has since been promoted.</div>
+                            <div class="achievement">Core technical member of the hiring committee, one of the main interviewers for the team, and part of the final hiring decision.</div>
+                            <div class="achievement">Led a cross-team effort with business and engineering to map where tenant data lives across the lakehouse, then designed and built an end-to-end tool that removes or masks a customer's data on request and verifies nothing is left behind. The same framework continuously scans for customer PII, which the team can label on demand and act on.</div>
                             <div class="achievement">Defined and delivered the target architecture: a production Apache
                                 Iceberg lakehouse on GCS (BigLake Metastore), queried by both BigQuery and Spark on
                                 Dataproc. Selected based on documented trade-offs: cost, multi-engine reads without
@@ -210,40 +209,13 @@
                                 through landing, bronze, and gold medallion layers, with automated Iceberg table
                                 maintenance. Orchestrated
                                 end-to-end on Cloud Composer (Airflow), the platform's primary orchestrator.</div>
-                            <div class="achievement">Led adoption of dbt Cloud as the platform's modeling and
-                                semantic/metrics layer, with automated testing and documentation standards; analytics
-                                engineers now build and own models. Reduced stakeholder-facing data incidents from 2–3
-                                per month to fewer than one every two months, and pipeline maintenance from 1–2
-                                days/week to a few hours.</div>
-                            <div class="achievement">Own technical delivery practices: CI/CD via GitHub Actions for all
-                                platform workloads (Spark pipelines and dbt models), release readiness and UAT
-                                coordination with stakeholders, and runbooks for support readiness. Defined data
-                                contracts, quality standards, and SLAs across teams.</div>
-                            <div class="achievement">Own security and compliance by design: column-level PII masking at
-                                ingest (BigQuery policies), GDPR right-to-erasure across Iceberg tables and snapshots,
-                                and cloud resources, IAM, and secrets managed as Infrastructure-as-Code via Terraform
-                                with PR review. End-to-end data lineage and metadata via dbt and GCP-native lineage
-                                tracking; partnered with security engineers on SOC 2 compliance for the analytics layer.
-                            </div>
-                            <div class="achievement">Drove a platform-wide cost program spanning BigQuery optimization
-                                and the Iceberg migration, lowering monthly spend by approximately 60% (from ¥1.2M to
-                                under ¥500K).
-                            </div>
-                            <div class="achievement">Optimized BigQuery workloads using system tables and billing
-                                exports: partitioning, clustering, and gold-layer star-schema modeling (dim_/fact_
-                                tables). Reduced query runtime by up to 90% and scan volume by 80%.</div>
-                            <div class="achievement">Delivered an end-to-end FinOps &amp; observability application on
-                                GKE (Kubernetes): daily cost collection across all GCP projects, expensive-query and
-                                cache-miss alerts, BigQuery freshness and quota alerts, pipeline summaries, and a
-                                central observability dashboard.</div>
-                            <div class="achievement">Designed a custom MCP server, a governed data-access API for
-                                AI-assisted analytics on BigQuery, providing schema discovery, plain-language querying
-                                of business metrics, restricted to gold tables via a security layer. Now extending it
-                                into active cost governance with dry-run cost gating and a read-only optimization
-                                advisor.</div>
-                            <div class="achievement">Mentor engineers and drive reuse of platform patterns to reduce
-                                technical debt.</div>
-                        </div>
+                            <div class="achievement">Led adoption of dbt Cloud as the platform's modeling and metrics layer, with testing and documentation standards; analytics engineers now build and own models. Reduced stakeholder-facing data incidents from 2-3 per month to fewer than one every two months, and pipeline maintenance from 1-2 days a week to a few hours.</div>
+                            <div class="achievement">Own technical delivery practices: CI/CD via GitHub Actions for all platform workloads, release readiness and UAT with stakeholders, and runbooks. Defined data contracts, quality standards and SLAs across teams.</div>
+                            <div class="achievement">Drove a platform-wide cost program spanning BigQuery optimization and the Iceberg migration, lowering monthly spend by about 60% (¥1.2M to under ¥500K) and cutting query runtime by up to 90%.</div>
+                            <div class="achievement">Defined and delivered the target architecture: a production Apache Iceberg lakehouse on GCS, queried by BigQuery and Spark on Dataproc. Built the team's core pipeline framework, running Scala/Spark ingestion of about 100 GB/day (peaks of 1 TB), orchestrated on Cloud Composer (Airflow).</div>
+                            <div class="achievement">Own security and compliance by design: PII masking at ingest, and cloud resources, IAM and secrets managed as code via Terraform with PR review. Partnered with security engineers on SOC 2 for the analytics layer.</div>
+                            <div class="achievement">Delivered a FinOps and observability application on GKE, and designed a governed MCP server for AI-assisted analytics on BigQuery, now being extended into active cost governance.</div>
+                                                    </div>
                         <div class="tech-stack">
                             <span class="tech-tag">Apache Iceberg</span>
                             <span class="tech-tag">BigQuery</span>

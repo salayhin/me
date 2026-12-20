@@ -36,17 +36,18 @@
 <body>
 
 <h1>Salayhin Md Sirajus</h1>
-<div class="tagline">Data Platform Architect | Solution Architecture &amp; Data Engineering</div>
+<div class="tagline">Technical Lead &amp; Data Platform Architect | Data Engineering</div>
 <div class="contact-line">
   <span>Tokyo, Japan</span> · <span>+81-080-6918-4753</span> · <span><a href="mailto:salayhin.lab@gmail.com">salayhin.lab@gmail.com</a></span> ·
   <span><a href="https://linkedin.com/in/salayhin">linkedin.com/in/salayhin</a></span> · <span><a href="https://github.com/salayhin">github.com/salayhin</a></span> · <span><a href="https://salayhin.github.io/me/">salayhin.github.io/me</a></span>
 </div>
 
 <h2>Summary</h2>
-<p>Solution architect and hands-on technical lead with 15+ years across backend engineering and large-scale cloud data platforms. Currently the sole architect and primary technical decision-maker for a company-wide data platform, setting target architecture and design standards and owning delivery from requirements to production with security and compliance integrated from day one.</p>
+<p>Technical lead and Data Platform Architect with 16+ years across backend engineering and large-scale cloud data platforms. Currently the sole architect and final technical decision-maker for a company-wide data platform: setting technical direction and engineering standards, reviewing code and architecture across the team, mentoring engineers, and owning delivery from requirements to production, with security and compliance integrated from day one.</p>
 
 <h2>Skills</h2>
 <ul class="skills-list">
+  <li><strong>Technical Leadership:</strong> technical direction, architecture and code reviews, go/no-go release decisions, mentoring, engineering standards, technical interviewing and hiring, delivery ownership</li>
   <li><strong>Architecture &amp; Design:</strong> Solution &amp; target architecture, HLD/LLD, architecture decision records, non-functional requirements, design reviews, Lakehouse (Apache Iceberg), Medallion Architecture</li>
   <li><strong>Data Modeling:</strong> Dimensional modeling (star schema), dbt semantic/metrics layer, AI/ML-ready models, data contracts</li>
   <li><strong>Data Engineering:</strong> SQL, Python, Scala, Apache Spark, ELT/ETL, Apache Airflow (Cloud Composer), dbt, Pub/Sub streaming, data quality &amp; monitoring</li>
@@ -65,18 +66,17 @@
   <div class="job-head"><h3>Zeals Co., Ltd · Tokyo, Japan</h3><span class="dates">Apr 2021 – Present</span></div>
   <div class="org">Staff Data Platform Engineer (Nov 2023–Present) · Senior Data Platform Engineer (Nov 2022–Oct 2023) · Senior Data &amp; Infrastructure Engineer, remote (Apr 2021–Oct 2022)</div>
   <ul>
-    <li>Sole architect and primary technical decision-maker for the company-wide data platform used by analytics, ML, and BI teams. Operate the BI layer (Tableau, Redash) as platform-managed services.</li>
-    <li>Translate stakeholder requirements into technical specifications. Author design documents (HLD-style proposals, architecture decision records) and platform standards, and lead architecture and design reviews.</li>
-    <li>Defined and delivered the target architecture: a production Apache Iceberg lakehouse on GCS (BigLake Metastore), queried by both BigQuery and Spark on Dataproc. Selected based on documented trade-offs: cost, multi-engine reads without duplication, and protobuf schema evolution.</li>
-    <li>Built the team's core pipeline framework: a Docker- and script-driven system that provisions ephemeral Dataproc clusters. It runs Scala/Spark ingestion of approximately 100 GB/day (peaking at 1 TB) of protobuf events from Pub/Sub through landing, bronze, and gold medallion layers, with automated Iceberg table maintenance. Orchestrated end-to-end on Cloud Composer (Airflow), the platform's primary orchestrator.</li>
-    <li>Led adoption of dbt Cloud as the platform's modeling and semantic/metrics layer, with automated testing and documentation standards; analytics engineers now build and own models. Reduced stakeholder-facing data incidents from 2–3 per month to fewer than one every two months, and pipeline maintenance from 1–2 days/week to a few hours.</li>
-    <li>Own technical delivery practices: CI/CD via GitHub Actions for all platform workloads (Spark pipelines and dbt models), release readiness and UAT coordination with stakeholders, and runbooks for support readiness. Defined data contracts, quality standards, and SLAs across teams.</li>
-    <li>Own security and compliance by design: column-level PII masking at ingest (BigQuery policies), GDPR right-to-erasure across Iceberg tables and snapshots, and cloud resources, IAM, and secrets managed as Infrastructure-as-Code via Terraform with PR review. End-to-end data lineage and metadata via dbt and GCP-native lineage tracking; partnered with security engineers on SOC 2 compliance for the analytics layer.</li>
-    <li>Drove a platform-wide cost program spanning BigQuery optimization and the Iceberg migration, lowering monthly spend by approximately 60% (from ¥1.2M to under ¥500K).</li>
-    <li>Optimized BigQuery workloads using system tables and billing exports: partitioning, clustering, and gold-layer star-schema modeling (dim_/fact_ tables). Reduced query runtime by up to 90% and scan volume by 80%.</li>
-    <li>Delivered an end-to-end FinOps &amp; observability application on GKE (Kubernetes): daily cost collection across all GCP projects, expensive-query and cache-miss alerts, BigQuery freshness and quota alerts, pipeline summaries, and a central observability dashboard.</li>
-    <li>Designed a custom MCP server, a governed data-access API for AI-assisted analytics on BigQuery, providing schema discovery, plain-language querying of business metrics, restricted to gold tables via a security layer. Now extending it into active cost governance with dry-run cost gating and a read-only optimization advisor.</li>
-    <li>Mentor engineers and drive reuse of platform patterns to reduce technical debt.</li>
+    <li>Technical lead and sole architect for the company-wide data platform used by analytics, ML and BI teams. Final decision-maker on platform architecture, with go/no-go sign-off on every change before it reaches production.</li>
+    <li>Review code and architecture across the data team and lead design reviews. Translate stakeholder requirements into technical specifications, design documents and platform standards.</li>
+    <li>Mentor two engineers on code organization, code review and design; one has since been promoted.</li>
+    <li>Core technical member of the hiring committee, one of the main interviewers for the team, and part of the final hiring decision.</li>
+    <li>Led a cross-team effort with business and engineering to map where tenant data lives across the lakehouse, then designed and built an end-to-end tool that removes or masks a customer's data on request and verifies nothing is left behind. The same framework continuously scans for customer PII, which the team can label on demand and act on.</li>
+    <li>Led adoption of dbt Cloud as the platform's modeling and metrics layer, with testing and documentation standards; analytics engineers now build and own models. Reduced stakeholder-facing data incidents from 2-3 per month to fewer than one every two months, and pipeline maintenance from 1-2 days a week to a few hours.</li>
+    <li>Own technical delivery practices: CI/CD via GitHub Actions for all platform workloads, release readiness and UAT with stakeholders, and runbooks. Defined data contracts, quality standards and SLAs across teams.</li>
+    <li>Drove a platform-wide cost program spanning BigQuery optimization and the Iceberg migration, lowering monthly spend by about 60% (¥1.2M to under ¥500K) and cutting query runtime by up to 90%.</li>
+    <li>Defined and delivered the target architecture: a production Apache Iceberg lakehouse on GCS, queried by BigQuery and Spark on Dataproc. Built the team's core pipeline framework, running Scala/Spark ingestion of about 100 GB/day (peaks of 1 TB), orchestrated on Cloud Composer (Airflow).</li>
+    <li>Own security and compliance by design: PII masking at ingest, and cloud resources, IAM and secrets managed as code via Terraform with PR review. Partnered with security engineers on SOC 2 for the analytics layer.</li>
+    <li>Delivered a FinOps and observability application on GKE, and designed a governed MCP server for AI-assisted analytics on BigQuery, now being extended into active cost governance.</li>
   </ul>
 </div>
 

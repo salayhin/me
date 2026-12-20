@@ -17,10 +17,10 @@ Technical Lead & Data Platform Architect | Data Engineering · Large-Scale Cloud
 
 ---
 
-## About (2,242 chars; LinkedIn limit 2,600)
+## About (2,253 chars; LinkedIn limit 2,600)
 
 Technical Lead & Data Platform Architect
-Sole architect and final technical decision-maker for a company-wide data platform.
+Sole data platform architect and final technical decision-maker for the company-wide platform.
 
 I design and deliver the data platforms other teams build on. Over 16 years I have moved from backend engineering into large-scale cloud data platforms, and today I own the full arc: requirements to technical specifications, target architecture and design standards, and delivery through release and run, with security and compliance integrated from day one.
 
@@ -46,9 +46,9 @@ I believe a modern platform must treat data as a product, and that the data plat
 ### Zeals Co., Ltd · Tokyo, Japan / Remote
 *Career progression across three roles (Apr 2021 – Present); joined remotely, relocated to Tokyo in 2022.*
 
-#### Staff Data Platform Engineer · Permanent · Nov 2023 – Present · Tokyo, Japan · On-site · 1,999 chars when pasted with blank lines (limit 2,000)
+#### Staff Data Platform Engineer · Permanent · Nov 2023 – Present · Tokyo, Japan · On-site · 1,998 chars when pasted with blank lines (limit 2,000)
 
-- Technical lead and sole architect for the company-wide data platform used by analytics, ML and BI teams. Final decision-maker on data platform architecture, with go/no-go sign-off on every production change.
+- Technical lead and sole data platform architect for the company-wide platform used by analytics, ML and BI teams. Final decision-maker on its architecture, with go/no-go sign-off on every production change.
 
 - Review code and architecture across the data team and lead design reviews. Turn stakeholder requirements into specifications, design documents and standards.
 
@@ -132,7 +132,7 @@ Then: Apache Iceberg · dbt · Data Modeling · Apache Airflow · BigQuery · Te
 
 ## Notes
 
-- **Attribution rule (updated 2026-12-21):** LinkedIn caps each role description at 2,000 characters. The Staff role carries all 11 résumé bullets, in résumé order, lightly shortened to fit (1,999 chars incl. blank lines): the 6 later bullets trimmed (delivery, cost, architecture/framework, security, FinOps/MCP merged wording, dbt) and the tenant-data bullet shortened. Senior Data Platform Engineer keeps only the BigQuery optimization bullet, which the résumé no longer lists separately. About is 1,991 chars (LinkedIn limit 2,600).
+- **Attribution rule (updated 2026-12-21):** LinkedIn caps each role description at 2,000 characters. The Staff role carries all 11 résumé bullets, in résumé order, lightly shortened to fit (1,998 chars incl. blank lines): the 6 later bullets trimmed (delivery, cost, architecture/framework, security, FinOps/MCP merged wording, dbt) and the tenant-data bullet shortened. Senior Data Platform Engineer keeps only the BigQuery optimization bullet, which the résumé no longer lists separately. About is 1,991 chars (LinkedIn limit 2,600).
 - **Honesty guardrails kept:** no "Leader"/people-management claims; "sole architect" = depth in a 6-person data org; MCP verb is "Designed"; AWS beyond S3/Lambda is personal projects; no Azure, Power Platform, or SAP; Japanese stays beginner.
 - **Pathao on LinkedIn (2026-09-09):** two roles (Senior Data Engineer Jun 2018–Dec 2019; Level 2 Jan 2020–May 2021, start date inferred from the earlier role's end, confirm). Lake/warehouse + reporting framework live under the earlier role; telemetry, 20+ sources, metrics framework, analytics ecosystem under Level 2. Removed unmeasurable 70% / 90% / 99.9% figures from the earlier role per the verified-metrics rule.
 - **Interview-probe readiness:** "up to 90%" query improvement (median vs. best-case); GDPR erasure mechanics on Iceberg snapshots; "runbooks" — be ready to show an operational procedure, not just a README; "semantic layer" — dbt metrics/semantic layer specifics.

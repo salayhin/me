@@ -17,14 +17,14 @@ Technical Lead & Data Platform Architect | Data Engineering · Large-Scale Cloud
 
 ---
 
-## About (2,224 chars; LinkedIn limit 2,600)
+## About (2,228 chars; LinkedIn limit 2,600)
 
 Technical Lead & Data Platform Architect
 Sole architect and final technical decision-maker for a company-wide data platform.
 
-I design and deliver the data platforms other teams build on. Over 16+ years I have moved from backend engineering into large-scale cloud data platforms, and today I own the full arc: requirements to technical specifications, target architecture and design standards, and delivery through release and run, with security and compliance integrated from day one.
+I design and deliver the data platforms other teams build on. Over 16 years I have moved from backend engineering into large-scale cloud data platforms, and today I own the full arc: requirements to technical specifications, target architecture and design standards, and delivery through release and run, with security and compliance integrated from day one.
 
-As technical lead, I am the final go/no-go decision-maker on platform architecture, review code and architecture across the team, mentor two engineers (one has since been promoted), and sit on the hiring committee as a core member.
+As technical lead, I am the final go/no-go decision-maker on data platform architecture, review code and architecture across the team, mentor two engineers (one has since been promoted), and sit on the hiring committee as a core member.
 
 Three areas I drive:
 

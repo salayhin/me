@@ -46,9 +46,9 @@ I believe a modern platform must treat data as a product, and that the data plat
 ### Zeals Co., Ltd · Tokyo, Japan / Remote
 *Career progression across three roles (Apr 2021 – Present); joined remotely, relocated to Tokyo in 2022.*
 
-#### Staff Data Platform Engineer · Permanent · Nov 2023 – Present · Tokyo, Japan · On-site · 1,998 chars when pasted with blank lines (limit 2,000)
+#### Staff Data Platform Engineer · Permanent · Nov 2023 – Present · Tokyo, Japan · On-site · 1,995 chars when pasted with blank lines (limit 2,000)
 
-- Technical lead and sole data platform architect for the company-wide platform used by analytics, ML and BI teams. Final decision-maker on its architecture, with go/no-go sign-off on every production change.
+- Technical lead and sole data platform architect for the company-wide platform used by analytics, ML and BI teams. Final decision-maker on data platform architecture, with go/no-go sign-off on every production change.
 
 - Review code and architecture across the data team and lead design reviews. Turn stakeholder requirements into specifications, design documents and standards.
 
@@ -60,7 +60,7 @@ I believe a modern platform must treat data as a product, and that the data plat
 
 - Led dbt Cloud adoption as the platform's modeling and metrics layer, with testing and docs standards; analytics engineers now own models. Cut data incidents from 2-3 a month to fewer than one every two months, and pipeline maintenance from 1-2 days a week to a few hours.
 
-- Own delivery: CI/CD via GitHub Actions for all workloads, release readiness and UAT, runbooks. Defined data contracts, quality standards and SLAs across teams.
+- Own delivery: CI/CD via GitHub Actions for all workloads, release readiness and UAT, runbooks. Defined data contracts, quality standards and SLAs.
 
 - Drove a platform-wide cost program (BigQuery optimization, Iceberg migration): spend down about 60% (¥1.2M to under ¥500K), query runtime down up to 90%.
 
@@ -132,7 +132,7 @@ Then: Apache Iceberg · dbt · Data Modeling · Apache Airflow · BigQuery · Te
 
 ## Notes
 
-- **Attribution rule (updated 2026-12-21):** LinkedIn caps each role description at 2,000 characters. The Staff role carries all 11 résumé bullets, in résumé order, lightly shortened to fit (1,998 chars incl. blank lines): the 6 later bullets trimmed (delivery, cost, architecture/framework, security, FinOps/MCP merged wording, dbt) and the tenant-data bullet shortened. Senior Data Platform Engineer keeps only the BigQuery optimization bullet, which the résumé no longer lists separately. About is 1,991 chars (LinkedIn limit 2,600).
+- **Attribution rule (updated 2026-12-21):** LinkedIn caps each role description at 2,000 characters. The Staff role carries all 11 résumé bullets, in résumé order, lightly shortened to fit (1,995 chars incl. blank lines): the 6 later bullets trimmed (delivery, cost, architecture/framework, security, FinOps/MCP merged wording, dbt) and the tenant-data bullet shortened. Senior Data Platform Engineer keeps only the BigQuery optimization bullet, which the résumé no longer lists separately. About is 1,991 chars (LinkedIn limit 2,600).
 - **Honesty guardrails kept:** no "Leader"/people-management claims; "sole architect" = depth in a 6-person data org; MCP verb is "Designed"; AWS beyond S3/Lambda is personal projects; no Azure, Power Platform, or SAP; Japanese stays beginner.
 - **Pathao on LinkedIn (2026-09-09):** two roles (Senior Data Engineer Jun 2018–Dec 2019; Level 2 Jan 2020–May 2021, start date inferred from the earlier role's end, confirm). Lake/warehouse + reporting framework live under the earlier role; telemetry, 20+ sources, metrics framework, analytics ecosystem under Level 2. Removed unmeasurable 70% / 90% / 99.9% figures from the earlier role per the verified-metrics rule.
 - **Interview-probe readiness:** "up to 90%" query improvement (median vs. best-case); GDPR erasure mechanics on Iceberg snapshots; "runbooks" — be ready to show an operational procedure, not just a README; "semantic layer" — dbt metrics/semantic layer specifics.
